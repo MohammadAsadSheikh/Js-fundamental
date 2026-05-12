@@ -1,0 +1,63 @@
+1. React Native fundamentals (deep)
+
+You must confidently explain:
+
+rendering lifecycle
+bridge
+JSI
+Fabric
+memory leaks
+FlatList optimization
+re-render prevention
+navigation performance
+Hermes
+OTA updates
+native modules
+TanStack Query
+Zustand
+2. Architecture
+
+You should explain:
+
+folder structure decisions
+state management choices
+API abstraction
+modularization
+offline-first design
+scalability decisions
+3. JavaScript + TypeScript
+
+Must become strong in:
+
+closures
+event loop
+async behavior
+promises
+prototypes
+advanced TypeScript
+generics
+utility types
+
+Many RN developers are weak here.
+
+4. System Design
+
+Very important for senior roles now.
+
+Prepare:
+
+design WhatsApp chat system
+design notification system
+design food delivery app
+design realtime tracking app
+
+
+AI
+OpenAI APIs
+RAG basics
+vector DB basics
+
+DevOps
+Docker
+GitHub Actions
+AWS basics
